@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 員工試上報名｜AI 員工裝到好</title>
+<meta name="description" content="你缺的不是課程，是一個幫你把事做完的 AI 員工。2027/1/10（日）晚上 7:00 免費說明，現場示範。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+:root{--bg:#edeaf6;--surface:#fff;--ink:#23243f;--muted:#5c5e7a;--accent:#2b2e5c;--amber:#a86e14;--amber-bg:#fdf3e0;--line:#d9d4ec;--ok:#1c7c4d;--err:#c0392b;--radius:16px}
+@media(prefers-color-scheme:dark){:root{--bg:#17182b;--surface:#22233d;--ink:#f0eef8;--muted:#b6b3cc;--accent:#aab0ff;--amber:#e0aa4e;--amber-bg:#3a2f18;--line:#3a3c5e}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;padding-bottom:96px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:56px 0 8px}
+h1,h2{font-family:"Noto Serif TC",serif;line-height:1.35}
+h2{font-size:clamp(24px,4.5vw,34px);margin-bottom:10px}
+.lead{color:var(--muted);margin-bottom:24px}
+.eyebrow{letter-spacing:.25em;font-weight:700;color:var(--accent);font-size:14px;margin-bottom:14px}
+.hero{padding-top:64px}
+.banner{background:var(--amber-bg);border:1px solid var(--amber);color:var(--amber);border-radius:var(--radius);padding:14px 18px;font-weight:700;margin-bottom:24px}
+h1{font-size:clamp(30px,6vw,48px);margin-bottom:16px}
+.sub{font-size:18px;color:var(--muted);margin-bottom:14px}
+.free{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin:20px 0 28px}
+.btn{display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:700;border-radius:999px;padding:14px 30px;text-decoration:none;font-size:17px}
+.btn-primary{background:var(--accent);color:#fff}
+@media(prefers-color-scheme:dark){.btn-primary{color:#17182b}}
+.btn-ghost{background:transparent;color:var(--accent);border:2px solid var(--accent);margin-left:10px}
+@media(max-width:560px){.btn{display:block;text-align:center;margin:0 0 12px}}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h3{font-size:18px;margin:10px 0 6px}
+.card p{color:var(--muted);font-size:15px}
+.icon{width:44px;height:44px;border-radius:12px;background:var(--bg);display:flex;align-items:center;justify-content:center;color:var(--accent)}
+.big{font-family:"Noto Serif TC",serif;font-size:26px;font-weight:900;color:var(--accent)}
+.report{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-top:36px;box-shadow:0 12px 32px rgba(43,46,92,.12)}
+.report-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:14px;font-weight:700}
+.tag{font-size:13px;background:var(--amber-bg);color:var(--amber);border-radius:999px;padding:2px 12px;font-weight:700}
+.report dl{display:grid;grid-template-columns:110px 1fr;gap:8px 14px;font-size:15px}
+.report dt{color:var(--muted);font-weight:700}
+.approve{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+.approve button{flex:1;min-width:140px;border-radius:999px;padding:12px;font:inherit;font-weight:700;cursor:pointer;border:2px solid var(--accent);background:transparent;color:var(--accent)}
+.approve button.on{background:var(--accent);color:#fff}
+@media(prefers-color-scheme:dark){.approve button.on{color:#17182b}}
+.note{margin-top:14px;font-weight:700;color:var(--accent)}
+ul.tick{list-style:none}
+ul.tick li{padding:10px 0 10px 34px;position:relative;border-bottom:1px dashed var(--line)}
+ul.tick li::before{content:"✓";position:absolute;left:4px;color:var(--ok);font-weight:900}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);margin-top:8px;font-size:15px}
+form{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px}
+label{display:block;font-weight:700;margin:18px 0 6px}
+input[type=text],input[type=tel],input[type=email]{width:100%;font:inherit;padding:13px 16px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+input:focus{outline:none;border-color:var(--accent)}
+.session{display:flex;gap:12px;align-items:center;border:2px solid var(--accent);border-radius:12px;padding:14px 16px;background:var(--bg);font-weight:700}
+.consent{display:flex;gap:10px;align-items:flex-start;margin:22px 0;font-size:15px;color:var(--muted)}
+.consent input{width:22px;height:22px;margin-top:3px;flex:none}
+.err{display:none;background:#fdecea;color:var(--err);border:2px solid var(--err);border-radius:12px;padding:14px 16px;font-size:19px;font-weight:900;margin:16px 0}
+.err.show{display:block}
+.success{display:none;text-align:center;background:var(--surface);border:2px solid var(--ok);border-radius:var(--radius);padding:36px 24px}
+.success.show{display:block}
+footer{padding:48px 0 24px;color:var(--muted);font-size:14px;text-align:center}
+.float-cta{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding:12px 20px;display:flex;gap:14px;align-items:center;justify-content:center;z-index:50;transition:transform .3s,opacity .3s}
+.float-cta.hide{transform:translateY(110%);opacity:0;pointer-events:none}
+.float-cta span{font-weight:700}
+@media(max-width:560px){.float-cta span{display:none}.float-cta .btn{flex:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<section class="hero">
+  <p class="eyebrow">AI 員工裝到好</p>
+  <div class="banner">發兩個月的薪水，頂人類員工半年，是真的嗎？先來試上看看。</div>
+  <h1>你缺的不是課程，是一個幫你把事做完的 AI 員工</h1>
+  <p class="sub">不用自己學、不用自己摸索——我們直接幫你把 AI 員工建好、上線，你只要每天看日報、按核准。</p>
+  <div class="free"><i data-lucide="calendar-clock"></i><div><strong>免費說明，現場示範</strong><br>2027/1/10（日）晚上 7:00 線上說明。預約後加 LINE，我們會傳提醒與參加連結給你。</div></div>
+  <a class="btn btn-primary" href="#signup">我要預約課程</a>
+  <a class="btn btn-ghost" href="#plan">看方案包含什麼</a>
+
+  <div class="report" aria-label="AI 員工日報示意">
+    <div class="report-head"><span>AI 員工日報（示意）</span><span class="tag">草稿待核准</span></div>
+    <dl>
+      <dt>昨天做了什麼</dt><dd>完成 3 篇貼文草稿、回覆 12 則私訊草稿、整理本週熱門話題</dd>
+      <dt>目前進度</dt><dd>本月內容已排程 18／30 篇，社群帳號運作正常</dd>
+      <dt>今天預計</dt><dd>產出週末活動貼文、追蹤未回覆的詢問訊息</dd>
+    </dl>
+    <div class="approve">
+      <button type="button" id="btn-approve">核准，照這樣發</button>
+      <button type="button" id="btn-reject">退回修改</button>
+    </div>
+    <p class="note" id="approve-note">你只要核准，剩下的它跑。</p>
+  </div>
+</section>
+
+<section>
+  <h2>老闆的痛，我們都懂</h2>
+  <p class="lead">不是你不努力，是事情永遠做不完。</p>
+  <div class="grid g2">
+    <div class="card"><div class="icon"><i data-lucide="moon-star"></i></div><h3>23:47，還在回私訊</h3><p>客人半夜問問題，你不回怕跑單，回了又沒了自己的時間。</p></div>
+    <div class="card"><div class="icon"><i data-lucide="calendar-x"></i></div><h3>第 9 天沒發文了</h3><p>粉專長草不是不想發，是每天光忙店裡就沒力氣想文案。</p></div>
+    <div class="card"><div class="icon"><i data-lucide="user-search"></i></div><h3>招募中，永遠招募中</h3><p>請人貴、難找、留不住，訓練好又離職，一切重來。</p></div>
+    <div class="card"><div class="icon"><i data-lucide="book-open"></i></div><h3>課程看到第 3 章就停了</h3><p>買了一堆 AI 課，沒時間學、學了也不知道怎麼用在自己店裡。</p></div>
+  </div>
+</section>
+
+<section id="plan">
+  <h2>方案包含五件事</h2>
+  <p class="lead">不是給你工具叫你自己來，是整套幫你裝到好。</p>
+  <div class="grid g3">
+    <div class="card"><div class="icon"><i data-lucide="bot"></i></div><h3>AI 員工建置</h3><p>依你的產業與說話風格，建置專屬 AI 員工，懂你的產品與客人。</p></div>
+    <div class="card"><div class="icon"><i data-lucide="share-2"></i></div><h3>社群上線</h3><p>最多 2 個社群帳號串接上線，開始穩定產出與回覆。</p></div>
+    <div class="card"><div class="icon"><i data-lucide="workflow"></i></div><h3>內容流程</h3><p>選題、寫稿、排程、回訊息，整套內容流程跑起來。</p></div>
+    <div class="card"><div class="icon"><i data-lucide="clipboard-list"></i></div><h3>日報回報</h3><p>每天一份日報：昨天做了什麼、目前進度、今天預計，你核准就好。</p></div>
+    <div class="card"><div class="icon"><i data-lucide="graduation-cap"></i></div><h3>交接教學</h3><p>手把手教你怎麼下指令、怎麼核准，之後自己也能輕鬆管。</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>服務條件</h2>
+  <div class="grid g3">
+    <div class="card"><p class="big">7 工作天</p><p>從啟動到上線，約 7 個工作天完成建置。</p></div>
+    <div class="card"><p class="big">最多 2 帳號</p><p>社群帳號串接最多 2 個，先把最重要的跑順。</p></div>
+    <div class="card"><p class="big">每月 30 篇</p><p>內容產出每月 30 篇，天天有文、不再長草。</p></div>
+    <div class="card"><p class="big">30 天陪跑</p><p>上線後 30 天陪跑調整，確保真的用得順。</p></div>
+    <div class="card"><p class="big">首批 3 名</p><p>首批僅開放 3 名，逐一建置、不大量接案。</p></div>
+    <div class="card"><p class="big">LINE 陪跑半年</p><p>交付後 LINE 陪跑半年，有問題隨時問。</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>怎麼開始</h2>
+  <div class="grid g2">
+    <div class="card"><div class="icon"><i data-lucide="calendar-check"></i></div><h3>1. 預約免費說明</h3><p>填下方表單，預約 1/10（日）晚上 7:00 免費說明。</p></div>
+    <div class="card"><div class="icon"><i data-lucide="message-circle"></i></div><h3>2. 加 LINE 送出</h3><p>按下報名完成會跳到 LINE，訊息已幫你打好，按送出即可。</p></div>
+    <div class="card"><div class="icon"><i data-lucide="bell-ring"></i></div><h3>3. 收到提醒連結</h3><p>說明會前，我們會用 LINE 傳提醒與參加連結給你。</p></div>
+    <div class="card"><div class="icon"><i data-lucide="sparkles"></i></div><h3>4. 試上後再決定</h3><p>先看現場示範、問清楚，覺得適合再決定，不勉強。</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>適合誰</h2>
+  <ul class="tick">
+    <li>一人公司、小店老闆，事情全部自己扛，沒時間經營社群</li>
+    <li>想用 AI 但不想花時間學課程、摸工具</li>
+    <li>請不到人、留不住人，想先用 AI 補上人力缺口</li>
+  </ul>
+  <p class="note">我們自己的社群，就是這樣營運的。</p>
+</section>
+
+<section>
+  <h2>常見問題</h2>
+  <details><summary>怎麼上課？</summary><p>1/10（日）晚上 7:00 線上免費說明，現場示範 AI 員工實際運作，預約後加 LINE，我們會傳參加連結與提醒給你。</p></details>
+  <details><summary>我完全不懂 AI，可以嗎？</summary><p>可以。這套服務就是設計給不懂 AI 的老闆：我們建置、我們上線，你只要看日報、按核准。</p></details>
+  <details><summary>需要準備什麼？</summary><p>準備你的社群帳號，以及簡單介紹你的產品或服務。其他建置工作交給我們，說明會上會講清楚。</p></details>
+  <details><summary>多久可以上線？</summary><p>啟動後約 7 個工作天完成建置與上線，之後 30 天陪跑調整。</p></details>
+  <details><summary>交付後怎麼辦？</summary><p>交付時有交接教學，教你下指令與核准；之後還有 LINE 陪跑半年，有問題隨時問。</p></details>
+  <details><summary>方案細節與費用？</summary><p>方案細節會在免費說明會上完整介紹，試上後再決定要不要加入，不勉強。</p></details>
+</section>
+
+<section id="signup">
+  <h2>預約免費說明</h2>
+  <p class="lead">填好資料，按「報名完成」會跳到 LINE，訊息已幫你打好，送出就完成預約。</p>
+  <form id="form" novalidate>
+    <label>參加場次</label>
+    <div class="session"><input type="radio" name="session" value="2027-01-10（日）晚上 7:00" checked> 2027/1/10（日）晚上 7:00 免費說明</div>
+    <label for="name">姓名 *</label>
+    <input type="text" id="name" autocomplete="name" placeholder="請填姓名">
+    <label for="phone">電話 *</label>
+    <input type="tel" id="phone" autocomplete="tel" placeholder="請填電話">
+    <label for="email">Email *</label>
+    <input type="email" id="email" autocomplete="email" placeholder="請填 Email">
+    <label for="company">公司名稱 *</label>
+    <input type="text" id="company" autocomplete="organization" placeholder="請填公司名稱">
+    <div class="consent"><input type="checkbox" id="consent"><label for="consent" style="margin:0;font-weight:400">我同意提供以上資料，作為本次預約聯繫與說明會通知使用。</label></div>
+    <div class="err" id="err" role="alert"></div>
+    <button class="btn btn-primary" type="submit" style="width:100%">報名完成，跳 LINE 送出</button>
+    <p style="text-align:center;margin-top:16px;color:var(--muted);font-size:15px">還沒加好友？<a href="https://lin.ee/UHvOocf" target="_blank" rel="noopener">點這裡加 LINE 好友</a></p>
+  </form>
+  <div class="success" id="success">
+    <h2>報名資料準備好了！</h2>
+    <p class="lead" style="margin:12px 0">即將跳到 LINE，請按送出完成預約。<br><span id="countdown">5</span> 秒後自動跳轉…</p>
+    <button class="btn btn-primary" id="go-now" type="button">立即跳 LINE</button>
+    <button class="btn btn-ghost" id="cancel" type="button">取消跳轉</button>
+  </div>
+</section>
+
+<footer>
+  <p>AI 員工裝到好｜2027/1/10（日）晚上 7:00 免費說明</p>
+  <p>有問題歡迎加 LINE 詢問：<a href="https://lin.ee/UHvOocf" target="_blank" rel="noopener">加好友</a></p>
+</footer>
+</div>
+
+<div class="float-cta" id="float-cta">
+  <span>1/10（日）19:00 免費說明</span>
+  <a class="btn btn-primary" href="#signup">我要預約</a>
+</div>
+
+<script>
+lucide.createIcons();
+var ba=document.getElementById('btn-approve'),br=document.getElementById('btn-reject'),note=document.getElementById('approve-note');
+ba.onclick=function(){ba.classList.add('on');br.classList.remove('on');note.textContent='已核准，AI 員工照這樣發。你只要核准，剩下的它跑。';};
+br.onclick=function(){br.classList.add('on');ba.classList.remove('on');note.textContent='已退回，AI 員工會修改後再送你核准。';};
+var cta=document.getElementById('float-cta'),signup=document.getElementById('signup');
+new IntersectionObserver(function(e){cta.classList.toggle('hide',e[0].isIntersecting);}).observe(signup);
+var timer=null,lineUrl='';
+function fail(msg,el){var err=document.getElementById('err');err.textContent=msg;err.classList.add('show');el.scrollIntoView({behavior:'smooth',block:'center'});el.focus&&el.focus();}
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var name=document.getElementById('name'),phone=document.getElementById('phone'),email=document.getElementById('email'),company=document.getElementById('company'),consent=document.getElementById('consent');
+  document.getElementById('err').classList.remove('show');
+  if(!name.value.trim())return fail('請填寫姓名',name);
+  if(!phone.value.trim())return fail('請填寫電話',phone);
+  if(!email.value.trim()||email.value.indexOf('@')<0)return fail('請填寫正確的 Email',email);
+  if(!company.value.trim())return fail('請填寫公司名稱',company);
+  if(!consent.checked)return fail('請勾選個資同意',consent);
+  var session=document.querySelector('input[name=session]:checked').value;
+  var msg='我要預約 AI 員工免費說明\n姓名：'+name.value.trim()+'\nEmail：'+email.value.trim()+'\n公司名稱：'+company.value.trim()+'\n電話：'+phone.value.trim()+'\n場次：'+session;
+  lineUrl='https://line.me/R/oaMessage/@988scppf/?'+encodeURIComponent(msg);
+  document.getElementById('form').style.display='none';
+  var s=document.getElementById('success');s.classList.add('show');s.scrollIntoView({behavior:'smooth',block:'center'});
+  var n=5,cd=document.getElementById('countdown');cd.textContent=n;
+  timer=setInterval(function(){n--;cd.textContent=n;if(n<=0){clearInterval(timer);location.href=lineUrl;}},1000);
+});
+document.getElementById('go-now').onclick=function(){if(timer)clearInterval(timer);location.href=lineUrl;};
+document.getElementById('cancel').onclick=function(){if(timer)clearInterval(timer);document.getElementById('countdown').textContent='—';};
+</script>
+</body>
+</html>
